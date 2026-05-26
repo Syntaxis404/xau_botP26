@@ -123,6 +123,11 @@ def log_cycle(
     setup_score: int | None = None,
     setup_grade: str | None = None,
     setup_components: dict | None = None,
+    # Entry Quality Engine
+    eq_score: float | None = None,
+    eq_tier: str | None = None,
+    eq_block: bool = False,
+    eq_explanation: str | None = None,
     # Execution gate
     exec_approved: bool | None = None,
     exec_priority: str | None = None,
@@ -158,6 +163,8 @@ def log_cycle(
     rejection_reason: str | None = None,
     # Optional: raw regime_info dict for convenience
     regime_info: dict | None = None,
+    # Safety net: silently absorb any future/unknown keyword arguments
+    **_extra_kw: object,
 ) -> dict:
     """
     Build and persist a cycle log record.
@@ -221,6 +228,11 @@ def log_cycle(
         "setup_score":      setup_score,
         "setup_grade":      setup_grade,
         "setup_components": setup_components,
+        # Entry Quality Engine
+        "eq_score":       eq_score,
+        "eq_tier":        eq_tier,
+        "eq_block":       eq_block,
+        "eq_explanation": eq_explanation,
         # Execution gate
         "exec_approved":  exec_approved,
         "exec_priority":  exec_priority,

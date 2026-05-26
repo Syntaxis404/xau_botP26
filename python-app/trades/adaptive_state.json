@@ -9,7 +9,7 @@
   "danger_reason": "Chop peligroso: mercado en rango con alta volatilidad",
   "risk_mode": "MINIMAL",
   "risk_mode_reason": "Mercado peligroso \u2014 r\u00e9gimen inestable",
-  "previous_risk_mode": "NORMAL",
+  "previous_risk_mode": "MINIMAL",
   "lot_multiplier": 0.25,
   "sl_multiplier": 2.5,
   "tp_multiplier": 2.5,
@@ -23,7 +23,7 @@
   "daily_loss_usd": 0.0,
   "safe_mode": false,
   "spread_points": null,
-  "updated_at": "2026-05-26T14:07:56+00:00",
+  "updated_at": "2026-05-26T14:08:56+00:00",
   "atr": 16.91,
   "price": 4521.16
 }

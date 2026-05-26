@@ -1,7 +1,7 @@
 {
   "available": true,
-  "updated_at": "2026-05-26T14:07:57+00:00",
-  "cycle_count": 1,
+  "updated_at": "2026-05-26T14:08:56+00:00",
+  "cycle_count": 3,
   "price": 4521.16,
   "signal": "NO TRADE",
   "session": "London + New York",
@@ -38,7 +38,7 @@
     "spread_zscore": null,
     "atr_zscore": null,
     "recommended_action": "avoid",
-    "window_size": 1
+    "window_size": 3
   },
   "optimization": {
     "available": false,
@@ -47,6 +47,8 @@
   },
   "rolling_stats": {
     "atr_samples": [
+      16.91,
+      16.91,
       16.91
     ],
     "spread_samples": []

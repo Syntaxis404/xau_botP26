@@ -1,0 +1,138 @@
+{
+  "computed_at": "2026-05-26T13:11:08.737673+00:00",
+  "summary": {
+    "total_signals": 4,
+    "trade_signals": 0,
+    "filtered_signals": 0,
+    "pending_signals": 0,
+    "closed_trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_rate": null,
+    "profit_factor": null,
+    "avg_rr": null,
+    "total_pnl_usd": 0.0,
+    "avg_pnl_per_trade": 0.0,
+    "best_trade_usd": 0.0,
+    "worst_trade_usd": 0.0,
+    "unique_trading_days": 2,
+    "signals_per_day": 2.0,
+    "trade_signals_per_day": 0.0,
+    "signals_last_7d": 4,
+    "trades_last_7d": 0,
+    "pnl_is_simulated": true
+  },
+  "by_session": {},
+  "by_strategy": {},
+  "by_day_of_week": {
+    "Mon": {
+      "count": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null
+    },
+    "Tue": {
+      "count": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null
+    },
+    "Wed": {
+      "count": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null
+    },
+    "Thu": {
+      "count": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null
+    },
+    "Fri": {
+      "count": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null
+    },
+    "Sat": {
+      "count": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null
+    },
+    "Sun": {
+      "count": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": null
+    }
+  },
+  "accuracy_by_score": {
+    "EXTREME (85+)": {
+      "count": 0,
+      "wins": 0,
+      "win_rate": null
+    },
+    "HIGH (70-84)": {
+      "count": 0,
+      "wins": 0,
+      "win_rate": null
+    },
+    "MEDIUM (50-69)": {
+      "count": 0,
+      "wins": 0,
+      "win_rate": null
+    },
+    "LOW (<50)": {
+      "count": 0,
+      "wins": 0,
+      "win_rate": null
+    }
+  },
+  "best_hours": [],
+  "simulated_drawdown": {
+    "max_drawdown_usd": 0.0,
+    "max_drawdown_pct": 0.0,
+    "current_equity": 0.0,
+    "peak_equity": 0.0,
+    "is_simulated": true
+  },
+  "equity_curve": [],
+  "last_signal": {
+    "id": "20260526_125639_9329",
+    "timestamp": "2026-05-26T12:56:39.932955+00:00",
+    "signal": "NO TRADE",
+    "strategy": "Breakout Momentum",
+    "score": 40,
+    "grade": "Medium Quality",
+    "confidence_tier": "MEDIUM",
+    "setup_grade": "B",
+    "entry_price": 4522.39,
+    "sl": null,
+    "tp": null,
+    "sl_distance": 36.42,
+    "tp_distance": 36.42,
+    "rr_ratio": 1.0,
+    "regime": "Ranging",
+    "session": "London",
+    "session_quality": "Normal",
+    "volatility": "High",
+    "danger_level": "DANGER",
+    "warnings": [
+      "\ud83d\udd04 Ranging trap \u2014 12-bar band 21.59 < ATR\u00d71.5 (27.32). Whipsaw risk is high.",
+      "\u26a1 Elevated volatility \u2014 ATR ratio 2.12\u00d7. Widen stops or wait for stabilisation."
+    ],
+    "lot_sizes": {
+      "conservative": 0.01,
+      "moderate": 0.01,
+      "aggressive": 0.01
+    },
+    "outcome": "pending",
+    "exit_price": null,
+    "pnl_usd": null,
+    "closed_at": null,
+    "duration_min": null
+  },
+  "last_trade_signal": null
+}

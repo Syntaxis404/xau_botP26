@@ -1,0 +1,2 @@
+id,timestamp,signal,strategy,score,grade,confidence_tier,setup_grade,session,session_quality,regime,volatility,entry_price,sl,tp,sl_distance,tp_distance,rr_ratio,danger_level,outcome,exit_price,pnl_usd,closed_at,duration_min
+20260526_125639_9329,2026-05-26T12:56:39.932955+00:00,NO TRADE,Breakout Momentum,40,Medium Quality,MEDIUM,B,London,Normal,Ranging,High,4522.39,,,36.42,36.42,1.0,DANGER,pending,,,,

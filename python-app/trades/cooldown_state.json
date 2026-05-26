@@ -1,0 +1,19 @@
+{
+  "active": false,
+  "reason": null,
+  "reason_type": null,
+  "activated_at": null,
+  "expires_at": null,
+  "duration_minutes": 0,
+  "trade_timestamps": [],
+  "consecutive_losses": 0,
+  "current_atr_ratio": 0.98,
+  "total_cooldowns": 0,
+  "history": [],
+  "warning_sent": false,
+  "last_updated": "2026-05-26 12:56:39 UTC",
+  "current_spread_pts": null,
+  "fakeout_count_today": 0,
+  "last_signal_direction": null,
+  "last_signal_at": null
+}

@@ -4,9 +4,9 @@
   "mt5_alive": true,
   "bridge_alive": true,
   "telegram_alive": true,
-  "engine_alive": false,
-  "safe_mode": true,
-  "cycle_count": 22,
-  "uptime_seconds": 164391,
-  "last_heartbeat": "2026-05-26T15:37:45Z"
+  "engine_alive": true,
+  "safe_mode": false,
+  "cycle_count": 24,
+  "uptime_seconds": 166951,
+  "last_heartbeat": "2026-05-26T16:20:24Z"
 }

@@ -434,6 +434,21 @@ def open_new_trade(
     selection: dict | None = None,
 ) -> None:
     """Record a new paper trade and send a Telegram alert with risk info."""
+    # ── SIGNALS_ONLY hard guard ────────────────────────────────────────────────
+    # This function must NEVER execute when SIGNALS_ONLY mode is active.
+    # The outer gate in main() already prevents this call, but this guard is a
+    # second safety net in case the function is called from any other path.
+    try:
+        from config import SIGNALS_ONLY as _SO_CHECK
+        if _SO_CHECK:
+            print(
+                f"[SIGNALS_ONLY] ⛔ BLOCKED open_new_trade({signal} @ {price}) "
+                f"— SIGNALS ONLY MODE is active. No trade will be placed."
+            )
+            return
+    except Exception as _so_err:
+        print(f"[SIGNALS_ONLY] ⚠️ Could not verify SIGNALS_ONLY flag: {_so_err} — proceeding with caution")
+
     trade_id = len(state["closed_trades"]) + len(state["open_trades"]) + 1
 
     trade = {

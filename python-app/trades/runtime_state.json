@@ -1,24 +1,14 @@
 {
   "status": "running",
-  "start_time": "2026-05-26 15:37:45 UTC",
-  "start_timestamp": 1779809865.449175,
-  "restart_count": 41,
+  "start_time": "2026-05-26 16:20:25 UTC",
+  "start_timestamp": 1779812425.22307,
+  "restart_count": 43,
   "total_crashes": 10,
   "last_crash_at": "2026-05-26 15:37:25 UTC",
   "last_crash_reason": "log_cycle() got an unexpected keyword argument 'eq_score'",
   "consecutive_failures": 0,
-  "last_healthy_at": "2026-05-26 15:37:45 UTC",
+  "last_healthy_at": "2026-05-26 16:20:27 UTC",
   "recovery_events": [
-    {
-      "timestamp": "2026-05-23 19:02:07 UTC",
-      "type": "PAUSED",
-      "message": "Bot paused via dashboard control"
-    },
-    {
-      "timestamp": "2026-05-23 19:04:03 UTC",
-      "type": "SHUTDOWN",
-      "message": "Bot stopped cleanly"
-    },
     {
       "timestamp": "2026-05-23 19:04:13 UTC",
       "type": "STARTUP",
@@ -258,319 +248,19 @@
       "timestamp": "2026-05-26 15:37:45 UTC",
       "type": "STARTUP",
       "message": "Bot started (run #41)"
+    },
+    {
+      "timestamp": "2026-05-26 16:17:35 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #42)"
+    },
+    {
+      "timestamp": "2026-05-26 16:20:25 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #43)"
     }
   ],
   "health_checks": [
-    {
-      "time": "2026-05-24 23:33:59 UTC",
-      "status": "ok",
-      "note": "cycle OK"
-    },
-    {
-      "time": "2026-05-24 23:38:59 UTC",
-      "status": "ok",
-      "note": "cycle OK"
-    },
-    {
-      "time": "2026-05-25 00:51:02 UTC",
-      "status": "ok",
-      "note": "cycle OK"
-    },
-    {
-      "time": "2026-05-25 00:56:02 UTC",
-      "status": "ok",
-      "note": "cycle OK"
-    },
-    {
-      "time": "2026-05-25 01:01:02 UTC",
-      "status": "ok",
-      "note": "cycle OK"
-    },
-    {
-      "time": "2026-05-26 14:07:57 UTC",
-      "status": "fail",
-      "note": "log_cycle() got an unexpected keyword argument 'eq_score'"
-    },
-    {
-      "time": "2026-05-26 14:08:26 UTC",
-      "status": "fail",
-      "note": "log_cycle() got an unexpected keyword argument 'eq_score'"
-    },
-    {
-      "time": "2026-05-26 14:08:56 UTC",
-      "status": "fail",
-      "note": "log_cycle() got an unexpected keyword argument 'eq_score'"
-    },
-    {
-      "time": "2026-05-26 14:09:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:09:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:10:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:10:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:11:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:11:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:12:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:12:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:13:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:13:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:14:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:14:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:15:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:15:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:16:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:16:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:17:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:17:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:18:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:18:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:19:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:19:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:20:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:20:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:21:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:21:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:22:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:22:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:23:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:23:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:24:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:24:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:25:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:25:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:26:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:26:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:27:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:27:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:28:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:28:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:29:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:29:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:30:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:30:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:31:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:31:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:32:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:32:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:33:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:33:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:34:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:34:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:35:26 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
-    {
-      "time": "2026-05-26 14:35:56 UTC",
-      "status": "fail",
-      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
-    },
     {
       "time": "2026-05-26 14:36:26 UTC",
       "status": "fail",
@@ -760,115 +450,325 @@
       "time": "2026-05-26 15:37:47 UTC",
       "status": "fail",
       "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:38:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:38:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:39:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:39:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:40:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:40:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:41:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:41:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:42:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:42:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:43:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:43:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:44:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:44:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:45:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:45:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:46:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:46:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:47:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:47:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:48:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:48:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:49:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:49:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:50:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:50:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:51:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:51:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:52:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:52:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:53:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:53:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:54:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:54:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:55:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:55:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:56:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:56:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:57:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:57:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:58:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:58:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:59:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 15:59:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:00:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:00:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:01:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:01:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:02:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:02:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:03:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:03:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:04:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:04:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:05:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:05:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:06:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:06:47 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:07:17 UTC",
+      "status": "fail",
+      "note": "Skipped (SAFE MODE): Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score"
+    },
+    {
+      "time": "2026-05-26 16:07:48 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-26 16:17:38 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-26 16:20:27 UTC",
+      "status": "ok",
+      "note": "cycle OK"
     }
   ],
-  "last_cycle_at": "2026-05-25 01:01:02 UTC",
+  "last_cycle_at": "2026-05-26 16:20:27 UTC",
   "paused_at": null,
   "stop_timestamp": 1779658894.739,
   "startup_error": null,
   "startup_phase": "RUNNING",
   "startup_log": [
     {
-      "time": "2026-05-24 22:06:06 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 7/8: Loading StabilityMonitor"
-    },
-    {
-      "time": "2026-05-24 22:06:06 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 8/8: Loading paper_trading + mt5_connector"
-    },
-    {
-      "time": "2026-05-24 23:23:55 UTC",
-      "phase": "STARTING",
-      "detail": "Watchdog process launched"
-    },
-    {
-      "time": "2026-05-24 23:23:55 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 1/8: Loading env_repair"
-    },
-    {
-      "time": "2026-05-24 23:23:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 2/8: Loading runtime_state"
-    },
-    {
-      "time": "2026-05-24 23:23:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 3/8: Loading config"
-    },
-    {
-      "time": "2026-05-24 23:23:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 4/8: Loading crash_logger"
-    },
-    {
-      "time": "2026-05-24 23:23:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 5/8: Loading telegram_bot"
-    },
-    {
-      "time": "2026-05-24 23:23:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 6/8: Loading bot_control + diagnostics"
-    },
-    {
-      "time": "2026-05-24 23:23:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 7/8: Loading StabilityMonitor"
-    },
-    {
-      "time": "2026-05-24 23:23:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 8/8: Loading paper_trading + mt5_connector"
-    },
-    {
-      "time": "2026-05-25 00:50:58 UTC",
-      "phase": "STARTING",
-      "detail": "Watchdog process launched"
-    },
-    {
-      "time": "2026-05-25 00:50:58 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 1/8: Loading env_repair"
-    },
-    {
-      "time": "2026-05-25 00:51:01 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 2/8: Loading runtime_state"
-    },
-    {
-      "time": "2026-05-25 00:51:01 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 3/8: Loading config"
-    },
-    {
-      "time": "2026-05-25 00:51:01 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 4/8: Loading crash_logger"
-    },
-    {
-      "time": "2026-05-25 00:51:01 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 5/8: Loading telegram_bot"
-    },
-    {
-      "time": "2026-05-25 00:51:01 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 6/8: Loading bot_control + diagnostics"
-    },
-    {
-      "time": "2026-05-25 00:51:01 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 7/8: Loading StabilityMonitor"
-    },
-    {
-      "time": "2026-05-25 00:51:01 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 8/8: Loading paper_trading + mt5_connector"
-    },
-    {
       "time": "2026-05-26 14:07:51 UTC",
       "phase": "STARTING",
       "detail": "Watchdog process launched"
@@ -1015,6 +915,106 @@
     },
     {
       "time": "2026-05-26 15:37:45 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 8/8: Loading paper_trading + mt5_connector"
+    },
+    {
+      "time": "2026-05-26 16:17:31 UTC",
+      "phase": "STARTING",
+      "detail": "Watchdog process launched"
+    },
+    {
+      "time": "2026-05-26 16:17:31 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 1/8: Loading env_repair"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 2/8: Loading runtime_state"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 3/8: Loading config"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 4/8: Loading crash_logger"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 5/8: Loading telegram_bot"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 5.5/8: Loading telegram_commands"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 6/8: Loading bot_control + diagnostics"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 7/8: Loading StabilityMonitor"
+    },
+    {
+      "time": "2026-05-26 16:17:35 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 8/8: Loading paper_trading + mt5_connector"
+    },
+    {
+      "time": "2026-05-26 16:20:22 UTC",
+      "phase": "STARTING",
+      "detail": "Watchdog process launched"
+    },
+    {
+      "time": "2026-05-26 16:20:22 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 1/8: Loading env_repair"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 2/8: Loading runtime_state"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 3/8: Loading config"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 4/8: Loading crash_logger"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 5/8: Loading telegram_bot"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 5.5/8: Loading telegram_commands"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 6/8: Loading bot_control + diagnostics"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 7/8: Loading StabilityMonitor"
+    },
+    {
+      "time": "2026-05-26 16:20:24 UTC",
       "phase": "CONNECTING",
       "detail": "Step 8/8: Loading paper_trading + mt5_connector"
     }

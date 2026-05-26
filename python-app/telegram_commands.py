@@ -234,6 +234,17 @@ def _handle_help(_args: list[str]) -> None:
     )
 
 
+def _signals_only_banner() -> str:
+    """Return a SIGNALS ONLY MODE banner line if the mode is active."""
+    try:
+        from config import SIGNALS_ONLY
+        if SIGNALS_ONLY:
+            return "🔇 SIGNALS ONLY MODE ACTIVE — sin ejecución de trades\n"
+    except Exception:
+        pass
+    return ""
+
+
 def _handle_status(_args: list[str]) -> None:
     """Read live state files and compose a rich status message."""
 
@@ -333,6 +344,7 @@ def _handle_status(_args: list[str]) -> None:
     _reply(
         f"📊 ESTADO DEL BOT — XAU/USD\n"
         f"─────────────────────────────────────────\n\n"
+        f"{_signals_only_banner()}"
         f"🤖 Estado:         {bot_status}\n"
         f"💰 Balance:        {balance}\n"
         f"📈 P&L hoy:        {daily_pnl}{daily_pnl_pct}\n"
@@ -714,6 +726,7 @@ def _handle_panel(_args: list[str]) -> None:
     _send_with_controls(
         f"🎛 PANEL DE CONTROL — XAU/USD BOT\n"
         f"─────────────────────────────────────────\n\n"
+        f"{_signals_only_banner()}"
         f"Usa los botones para controlar el bot:\n\n"
         f"  ▶ Start    — Iniciar el bot\n"
         f"  ⏸ Stop     — Detener el bot\n"
@@ -897,6 +910,7 @@ def _handle_alive(_args: list[str]) -> None:
     _send_with_controls(
         f"❤️ BOT HEARTBEAT — XAU/USD\n"
         f"─────────────────────────────────────────\n\n"
+        f"{_signals_only_banner()}"
         f"{status_icon} Estado:        {status_label}\n"
         f"💓 Heartbeat:   {bot_alive_str}  ({heartbeat_age})\n"
         f"⏱ Uptime:       {uptime_str}\n"

@@ -308,9 +308,19 @@ def _build_tg_heartbeat(runtime: dict, format_uptime_fn) -> str:
     except Exception:
         pass
 
+    # SIGNALS_ONLY mode indicator
+    signals_only_line = ""
+    try:
+        from config import SIGNALS_ONLY as _SO
+        if _SO:
+            signals_only_line = "🔇 SIGNALS ONLY MODE ACTIVE\n"
+    except Exception:
+        pass
+
     return (
         f"✅ BOT ALIVE — XAU/USD\n"
         f"──────────────────────────────────────\n\n"
+        f"{signals_only_line}"
         f"⏱ Uptime:      {uptime_str}\n"
         f"🔁 Ciclos OK:  {cycles}\n"
         f"💥 Crashes:    {crashes}\n"

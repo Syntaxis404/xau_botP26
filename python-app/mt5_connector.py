@@ -374,6 +374,9 @@ def open_trade(
     """
     Send a market order to open a new position.
 
+    SIGNALS_ONLY guard: if config.SIGNALS_ONLY is True this function returns
+    immediately with a blocked result — no order is ever sent to the broker.
+
     Args:
         signal:      "BUY" or "SELL"
         price:       Reference entry price (used in simulation mode)
@@ -406,6 +409,32 @@ def open_trade(
             "latency_ms":  0.0, "retcode":     None,
             "message":     f"Invalid signal: {signal}", "mode": get_mode(),
         }
+
+    # ── SIGNALS_ONLY hard guard ────────────────────────────────────────────────
+    try:
+        from config import SIGNALS_ONLY as _SO
+        if _SO:
+            _msg = (
+                f"[SIGNALS_ONLY] ⛔ mt5_connector.open_trade BLOCKED "
+                f"({direction} {volume} lots @ {price}) "
+                f"— SIGNALS ONLY MODE is active. No order sent."
+            )
+            print(_msg)
+            return {
+                "success":     False,
+                "ticket":      None,
+                "price":       price,
+                "volume":      volume,
+                "signal":      direction,
+                "stop_loss":   stop_loss,
+                "take_profit": take_profit,
+                "latency_ms":  0.0,
+                "retcode":     None,
+                "message":     "BLOCKED: SIGNALS ONLY MODE is active — no order sent",
+                "mode":        "signals_only",
+            }
+    except Exception as _so_err:
+        print(f"[SIGNALS_ONLY] ⚠️ Could not verify SIGNALS_ONLY flag in open_trade: {_so_err}")
 
     if not MT5_REAL_MODE:
         # Simulation: assign a random fake ticket number

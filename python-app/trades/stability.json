@@ -1,12 +1,12 @@
 {
-  "safe_mode": true,
-  "safe_mode_reason": "Trading engine crashed 3 consecutive times: log_cycle() got an unexpected keyword argument 'eq_score'",
-  "safe_mode_activated_at": "2026-05-26T15:37:25Z",
-  "safe_mode_auto_clear_at": "2026-05-26T16:07:25Z",
+  "safe_mode": false,
+  "safe_mode_reason": null,
+  "safe_mode_activated_at": null,
+  "safe_mode_auto_clear_at": null,
   "components": {
     "watchdog": {
       "status": "ok",
-      "last_ok_at": "2026-05-26T15:37:46Z",
+      "last_ok_at": "2026-05-26T16:20:26Z",
       "failures": 0,
       "detail": "Watchdog loop running"
     },
@@ -28,20 +28,20 @@
     "telegram": {
       "status": "ok",
       "failures": 0,
-      "last_ok_at": "2026-05-26T15:37:45Z",
+      "last_ok_at": "2026-05-26T16:20:25Z",
       "detail": "Telegram operational"
     },
     "trading_engine": {
-      "status": "critical",
-      "last_cycle_at": "2026-05-25T01:01:02Z",
-      "consecutive_failures": 3,
-      "detail": "3 consecutive failure(s): log_cycle() got an unexpected keyword argument 'eq_score'",
+      "status": "ok",
+      "last_cycle_at": "2026-05-26T16:20:27Z",
+      "consecutive_failures": 0,
+      "detail": "Last cycle OK at 2026-05-26T16:20:27Z",
       "failures": 0
     }
   },
   "uptime_since": "2026-05-24T17:57:54Z",
   "total_reconnect_attempts": 0,
-  "cycle_count": 22,
-  "last_updated": "2026-05-26T15:37:46Z",
+  "cycle_count": 25,
+  "last_updated": "2026-05-26T16:20:27Z",
   "version": 2
 }

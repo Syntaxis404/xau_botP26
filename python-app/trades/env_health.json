@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "checked_at": "2026-05-25 00:51 UTC",
+  "checked_at": "2026-05-26 14:07 UTC",
   "python_version": "3.11.14",
   "packages": [
     {
@@ -24,16 +24,6 @@
       "description": "Numerical computing for indicators"
     },
     {
-      "name": "yfinance",
-      "pip_name": "yfinance",
-      "import_name": "yfinance",
-      "available": true,
-      "version": "1.4.0",
-      "critical": true,
-      "installed_this_session": false,
-      "description": "Yahoo Finance market data feed"
-    },
-    {
       "name": "requests",
       "pip_name": "requests",
       "import_name": "requests",
@@ -41,7 +31,7 @@
       "version": "2.34.2",
       "critical": true,
       "installed_this_session": false,
-      "description": "HTTP client for Telegram & news feed"
+      "description": "HTTP client for Telegram, TwelveData & news feed"
     },
     {
       "name": "pytz",

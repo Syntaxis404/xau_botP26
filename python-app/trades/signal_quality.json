@@ -1,0 +1,20 @@
+{
+  "signal": "NO TRADE",
+  "allowed": true,
+  "block_reasons": [],
+  "composite_score": 100,
+  "strategy": "breakout_momentum",
+  "filters": {
+    "m1_confirmation": {
+      "enabled": true,
+      "pass": true,
+      "aligned": null,
+      "detail": "NO TRADE \u2014 M1 check skipped"
+    },
+    "trend_strength": {
+      "enabled": true,
+      "pass": true,
+      "ema_sep_pct_1h": 0.0302,
+      "ema_sep_pct_15m": 0.1862,
+      "trend_aligned": true,
+      "strong_enough": 

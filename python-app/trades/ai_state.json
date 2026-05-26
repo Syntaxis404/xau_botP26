@@ -1,0 +1,54 @@
+{
+  "available": true,
+  "updated_at": "2026-05-26T14:07:57+00:00",
+  "cycle_count": 1,
+  "price": 4521.16,
+  "signal": "NO TRADE",
+  "session": "London + New York",
+  "market": {
+    "classification": "dangerous",
+    "confidence": 65,
+    "bias": "bearish",
+    "risk_level": "extreme",
+    "reasoning": "ATR 1.9× baseline; régimen PELIGROSO; consistencia 70%; 1H+15M alineados; volatilidad high",
+    "trade_recommendation": "avoid",
+    "scores": {
+      "trending": 38,
+      "ranging": 42,
+      "dangerous": 65,
+      "unstable": 0,
+      "favorable": 38
+    }
+  },
+  "trade_filter": {
+    "signal": "NO TRADE",
+    "approved": null,
+    "probability_score": null,
+    "confidence_enhancement": 0,
+    "rejection_reasons": [],
+    "risk_warnings": [],
+    "recommendation": "no_signal",
+    "factors": {}
+  },
+  "anomaly": {
+    "detected": true,
+    "type": "volatility_explosion",
+    "severity": "critical",
+    "description": "Régimen peligroso",
+    "spread_zscore": null,
+    "atr_zscore": null,
+    "recommended_action": "avoid",
+    "window_size": 1
+  },
+  "optimization": {
+    "available": false,
+    "message": "Se necesitan 8+ trades cerrados (hay 0)",
+    "trades_analyzed": 0
+  },
+  "rolling_stats": {
+    "atr_samples": [
+      16.91
+    ],
+    "spread_samples": []
+  }
+}

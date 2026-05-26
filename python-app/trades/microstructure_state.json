@@ -2,9 +2,9 @@
   "enabled": true,
   "hard_block": false,
   "block_reason": "",
-  "env_score": 35.0,
-  "env_grade": "POOR",
-  "env_grade_color": "red",
+  "env_score": 80.0,
+  "env_grade": "EXCELLENT",
+  "env_grade_color": "green",
   "safety_mode": {
     "min_env_score": 35,
     "max_trades_mult": 1.0,
@@ -15,13 +15,13 @@
     "requested": "NORMAL",
     "auto_tuned": false
   },
-  "min_confidence": 55,
+  "min_confidence": 50,
   "warnings": [
-    "\ud83e\udea4 WICK TRAP \u2014 bullish reversal after downward excursion"
+    "\ud83e\udea4 WHIPSAW PATTERN \u2014 3 direction reversals in 5 candles"
   ],
   "warning_count": 1,
   "spread_baseline": 2.5,
-  "timestamp_utc": "2024-01-01 14:00 UTC",
+  "timestamp_utc": "2026-05-26 14:07 UTC",
   "details": {
     "open_protect": {
       "active": false,
@@ -29,69 +29,69 @@
       "remaining_minutes": 0.0,
       "confidence_boost": 0,
       "max_spread_mult": null,
-      "weekday": 6,
+      "weekday": 1,
       "description": "Open protection inactive"
     },
     "spread_anomaly": {
       "anomaly": false,
       "explosion": false,
       "spike_rate": false,
-      "current_spread": 2.5,
-      "baseline": null,
+      "current_spread": null,
+      "baseline": 2.5,
       "ratio": null,
       "rate_of_change": null,
-      "description": "Spread normal",
+      "description": "Spread data unavailable",
       "score_penalty": 0
     },
     "liquidity_sweep": {
       "sweep_detected": false,
-      "manipulation_risk": "ELEVATED",
-      "wick_ratio": 12.18,
-      "description": "Elevated manipulation risk \u2014 1 spike candle (wick/body 12.2\u00d7)",
-      "score_penalty": 15,
+      "manipulation_risk": "LOW",
+      "wick_ratio": 1.77,
+      "description": "No sweep detected",
+      "score_penalty": 0,
       "candles_checked": 3
     },
     "false_breakout": {
       "trap_detected": true,
       "confirmation_score": 30,
       "consecutive_closes": -2,
-      "description": "WICK TRAP \u2014 bullish reversal after downward excursion",
+      "description": "WHIPSAW PATTERN \u2014 3 direction reversals in 5 candles",
       "score_penalty": 25
     },
     "volatility_shock": {
       "shock_detected": false,
-      "gap_detected": true,
-      "atr_ratio": 0.17,
-      "gap_pct": 1.086,
+      "gap_detected": false,
+      "atr_ratio": 1.17,
+      "gap_pct": 0.019,
       "stabilizing": false,
-      "description": "GAP DETECTED \u2014 1.09% open gap",
-      "score_penalty": 25,
+      "description": "Volatility normal",
+      "score_penalty": 0,
       "aggressiveness_reduction": 0
     },
     "session_intel": {
-      "session_type": "NEW_YORK",
-      "liquidity_quality": "HIGH",
+      "session_type": "LONDON_NY_OVERLAP",
+      "liquidity_quality": "PEAK",
       "in_transition": false,
-      "confidence_adjust": 0,
-      "risk_multiplier": 1.0,
-      "score_bonus": 0,
+      "confidence_adjust": 5,
+      "risk_multiplier": 1.1,
+      "score_bonus": 5,
       "score_penalty": 0,
-      "description": "NEW_YORK  \u2014 Liquidity: HIGH"
+      "description": "LONDON_NY_OVERLAP  \u2014 Liquidity: PEAK"
     },
     "env_score": {
-      "score": 35.0,
-      "grade": "POOR",
-      "grade_color": "red",
+      "score": 80.0,
+      "grade": "EXCELLENT",
+      "grade_color": "green",
       "penalties": {
         "spread_anomaly": 0,
-        "liquidity_sweep": 15,
+        "liquidity_sweep": 0,
         "false_breakout": 25,
-        "volatility_shock": 25,
+        "volatility_shock": 0,
         "session_quality": 0,
         "open_protection": 0
       },
-      "total_penalty": 65,
-      "bonus": 0
+      "total_penalty": 25,
+      "bonus": 5
     }
   }
 }

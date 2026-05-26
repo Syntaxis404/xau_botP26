@@ -57,6 +57,29 @@ from user_profile import (
 # ── State file (offset tracking) ─────────────────────────────────────────────
 _CMD_STATE_FILE = os.path.join(TRADES_DIR, "telegram_commands_state.json")
 
+# ── Dynamic credential loader ─────────────────────────────────────────────────
+
+def _get_credentials() -> tuple[str, str]:
+    """
+    Read TOKEN + CHAT_ID on every call so late-bound config (set via the
+    dashboard wizard after the bot has already started) is picked up without
+    needing a restart.
+
+    Priority: env vars → trades/saved_config.json → module-level config import
+    """
+    tok = os.getenv("TELEGRAM_BOT_TOKEN", TOKEN)
+    cid = os.getenv("TELEGRAM_CHAT_ID",   CHAT_ID)
+    if not tok or not cid:
+        try:
+            cfg_path = os.path.join(TRADES_DIR, "saved_config.json")
+            with open(cfg_path) as _fh:
+                _cfg = json.load(_fh)
+            tok = tok or _cfg.get("TELEGRAM_BOT_TOKEN", "")
+            cid = cid or _cfg.get("TELEGRAM_CHAT_ID",  "")
+        except Exception:
+            pass
+    return tok, cid
+
 # ── Inline control keyboard ───────────────────────────────────────────────────
 _CONTROL_KEYBOARD: list[list[dict]] = [
     [
@@ -1025,26 +1048,62 @@ class TelegramCommandListener:
     def is_alive(self) -> bool:
         return bool(self._thread and self._thread.is_alive())
 
+    def maybe_restart(self) -> bool:
+        """
+        Check whether the polling thread is still alive.
+        If it has died unexpectedly, restart it automatically.
+        Returns True if a restart was performed.
+        """
+        if self._stop_event.is_set():
+            return False
+        if self.is_alive():
+            return False
+        print("[TelegramCmd] ⚠️ Polling thread died — auto-restarting…")
+        try:
+            self._error_count = 0
+            self._thread = threading.Thread(
+                target=self._run,
+                name="TelegramCommandListener",
+                daemon=True,
+            )
+            self._thread.start()
+            print("[TelegramCmd] ✅ Polling thread restarted")
+            return True
+        except Exception as exc:
+            print(f"[TelegramCmd] ❌ Failed to restart polling thread: {exc}")
+            return False
+
     # ── Internal loop ─────────────────────────────────────────────────────────
 
     def _run(self) -> None:
+        """
+        Self-healing polling loop.
+
+        The inner try/except handles per-poll errors with exponential backoff.
+        The outer try/except catches any unhandled exception that escapes the
+        inner loop and logs it — the thread then exits, and maybe_restart()
+        (called from the watchdog main loop) will relaunch it.
+        """
         print("[TelegramCmd] Polling thread active")
-        while not self._stop_event.is_set():
-            try:
-                self._poll_once()
-                # Reset error counter on any successful call
-                self._error_count = 0
-            except Exception as exc:
-                self._error_count += 1
-                sleep_s = min(
-                    self._ERROR_SLEEP_MIN * (2 ** min(self._error_count - 1, 3)),
-                    self._ERROR_SLEEP_MAX,
-                )
-                print(
-                    f"[TelegramCmd] Poll error (#{self._error_count}): {exc} "
-                    f"— retrying in {sleep_s:.0f}s"
-                )
-                self._stop_event.wait(timeout=sleep_s)
+        try:
+            while not self._stop_event.is_set():
+                try:
+                    self._poll_once()
+                    # Reset error counter on any successful call
+                    self._error_count = 0
+                except Exception as exc:
+                    self._error_count += 1
+                    sleep_s = min(
+                        self._ERROR_SLEEP_MIN * (2 ** min(self._error_count - 1, 3)),
+                        self._ERROR_SLEEP_MAX,
+                    )
+                    print(
+                        f"[TelegramCmd] Poll error (#{self._error_count}): {exc} "
+                        f"— retrying in {sleep_s:.0f}s"
+                    )
+                    self._stop_event.wait(timeout=sleep_s)
+        except Exception as fatal_exc:
+            print(f"[TelegramCmd] ❌ Fatal error in polling thread: {fatal_exc}")
         print("[TelegramCmd] Polling thread exiting")
 
     def _poll_once(self) -> None:
@@ -1054,7 +1113,10 @@ class TelegramCommandListener:
         Blocks for up to _LONG_POLL_TIMEOUT seconds while waiting for
         messages.  Returns immediately after processing whatever arrived.
         """
-        if not TOKEN or not CHAT_ID:
+        # Read credentials dynamically — picks up credentials configured via
+        # the dashboard wizard after the bot has already started, no restart needed.
+        _tok, _cid = _get_credentials()
+        if not _tok or not _cid:
             # No credentials — sleep and wait for config to appear
             self._stop_event.wait(timeout=60)
             return
@@ -1062,7 +1124,7 @@ class TelegramCommandListener:
         state  = _load_state()
         offset = state.get("offset", 0)
 
-        url    = f"https://api.telegram.org/bot{TOKEN}/getUpdates"
+        url    = f"https://api.telegram.org/bot{_tok}/getUpdates"
         params: dict[str, Any] = {
             "timeout":        self._LONG_POLL_TIMEOUT,
             "limit":          20,
@@ -1108,13 +1170,13 @@ class TelegramCommandListener:
                 cq_chat    = (cq.get("message") or {}).get("chat", {})
                 cq_chat_id = str(cq_chat.get("id", "")) if cq_chat else ""
 
-                print(f"[TelegramCmd] 🔘 callback_query recibido: data='{cq_data}' "
+                print(f"[TelegramCmd] command received: callback_query data='{cq_data}' "
                       f"from=@{cq_user} chat={cq_chat_id or '?'}")
 
                 # Security: only accept from our configured chat
-                if cq_chat_id and CHAT_ID and str(cq_chat_id) != str(CHAT_ID):
+                if cq_chat_id and _cid and str(cq_chat_id) != str(_cid):
                     print(f"[TelegramCmd] 🚫 callback_query filtrado: "
-                          f"chat_id={cq_chat_id} != CHAT_ID={CHAT_ID}")
+                          f"chat_id={cq_chat_id} != CHAT_ID={_cid}")
                     try:
                         answer_callback_query(cq_id, "⛔ No autorizado")
                     except Exception:
@@ -1146,7 +1208,7 @@ class TelegramCommandListener:
             chat_id = str(chat.get("id", "")) if chat else ""
 
             # Ignore messages from unknown chats (security)
-            if chat_id and CHAT_ID and str(chat_id) != str(CHAT_ID):
+            if chat_id and _cid and str(chat_id) != str(_cid):
                 continue
 
             if not text:
@@ -1154,7 +1216,7 @@ class TelegramCommandListener:
 
             cmd, args = _parse_command(text)
             if cmd:
-                print(f"[TelegramCmd] /{cmd} {args}")
+                print(f"[TelegramCmd] command received: /{cmd} args={args}")
                 _dispatch(cmd, args, chat_id or None)
 
         # Acknowledge all processed updates by advancing the offset
@@ -1174,14 +1236,15 @@ def poll_and_process() -> int:
     commands.  Used only when the background listener cannot be started.
     Returns the number of commands processed.
     """
-    if not TOKEN or not CHAT_ID:
+    _tok, _cid = _get_credentials()
+    if not _tok or not _cid:
         return 0
 
     state  = _load_state()
     offset = state.get("offset", 0)
 
     try:
-        url    = f"https://api.telegram.org/bot{TOKEN}/getUpdates"
+        url    = f"https://api.telegram.org/bot{_tok}/getUpdates"
         params: dict[str, Any] = {"timeout": 3, "limit": 20}
         if offset:
             params["offset"] = offset
@@ -1210,13 +1273,14 @@ def poll_and_process() -> int:
         chat    = msg.get("chat", {})
         chat_id = str(chat.get("id", "")) if chat else ""
 
-        if chat_id and CHAT_ID and str(chat_id) != str(CHAT_ID):
+        if chat_id and _cid and str(chat_id) != str(_cid):
             continue
         if not text:
             continue
 
         cmd, args = _parse_command(text)
         if cmd:
+            print(f"[TelegramCmd] command received: /{cmd} args={args}")
             _dispatch(cmd, args, chat_id or None)
             processed += 1
 

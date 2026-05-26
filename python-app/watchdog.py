@@ -671,7 +671,9 @@ def main():
     _last_cmd = "running"
 
     # Telegram heartbeat tracking
-    _last_tg_heartbeat: float = 0.0  # epoch seconds of last ✅ Bot alive message
+    _last_tg_heartbeat: float = 0.0   # epoch seconds of last ✅ Bot alive message
+    _last_tg_liveness:  float = 0.0   # epoch seconds of last listener liveness check
+    _TG_LIVENESS_INTERVAL = 60        # check listener thread health every 60 s
 
     # ──────────────────────────────────────────────────────────────────────────
     # MAIN LOOP
@@ -720,7 +722,19 @@ def main():
                 except Exception as _he:
                     print(f"[WATCHDOG] TG heartbeat failed (non-fatal): {_he}")
 
-        # 4b. Read control command
+        # 4b. Telegram listener liveness check — auto-restart if thread died
+        if _tg_listener is not None:
+            _now_ts2 = time.time()
+            if _now_ts2 - _last_tg_liveness >= _TG_LIVENESS_INTERVAL:
+                _last_tg_liveness = _now_ts2
+                try:
+                    restarted = _tg_listener.maybe_restart()
+                    if restarted:
+                        print(f"[WATCHDOG] Telegram listener auto-restarted at {_now_str()}")
+                except Exception as _lr:
+                    print(f"[WATCHDOG] Listener liveness check error (non-fatal): {_lr}")
+
+        # 4c. Read control command
         try:
             ctrl = load_control_fn()
             cmd  = ctrl.get("command", "running")

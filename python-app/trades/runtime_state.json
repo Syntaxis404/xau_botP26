@@ -1,24 +1,14 @@
 {
-  "status": "running",
-  "start_time": "2026-05-25 00:51:01 UTC",
-  "start_timestamp": 1779670261.724724,
-  "restart_count": 38,
-  "total_crashes": 1,
-  "last_crash_at": "2026-05-24 17:56:47 UTC",
-  "last_crash_reason": "Startup crash in StabilityMonitor: invalid syntax (stability_monitor.py, line 489)",
-  "consecutive_failures": 0,
-  "last_healthy_at": "2026-05-25 01:01:02 UTC",
+  "status": "recovering",
+  "start_time": "2026-05-26 14:07:54 UTC",
+  "start_timestamp": 1779804474.766247,
+  "restart_count": 39,
+  "total_crashes": 2,
+  "last_crash_at": "2026-05-26 14:07:57 UTC",
+  "last_crash_reason": "log_cycle() got an unexpected keyword argument 'eq_score'",
+  "consecutive_failures": 1,
+  "last_healthy_at": "2026-05-26 14:07:54 UTC",
   "recovery_events": [
-    {
-      "timestamp": "2026-05-23 16:55:11 UTC",
-      "type": "STARTUP",
-      "message": "Bot started (run #10)"
-    },
-    {
-      "timestamp": "2026-05-23 17:03:22 UTC",
-      "type": "PAUSED",
-      "message": "Bot paused via dashboard control"
-    },
     {
       "timestamp": "2026-05-23 17:03:47 UTC",
       "type": "SHUTDOWN",
@@ -258,14 +248,19 @@
       "timestamp": "2026-05-25 00:51:01 UTC",
       "type": "STARTUP",
       "message": "Bot started (run #38)"
+    },
+    {
+      "timestamp": "2026-05-26 14:07:54 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #39)"
+    },
+    {
+      "timestamp": "2026-05-26 14:07:57 UTC",
+      "type": "CRASH",
+      "message": "Crash #2: log_cycle() got an unexpected keyword argument 'eq_score'"
     }
   ],
   "health_checks": [
-    {
-      "time": "2026-05-23 13:21:54 UTC",
-      "status": "ok",
-      "note": "cycle OK"
-    },
     {
       "time": "2026-05-23 13:26:54 UTC",
       "status": "ok",
@@ -760,6 +755,11 @@
       "time": "2026-05-25 01:01:02 UTC",
       "status": "ok",
       "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-26 14:07:57 UTC",
+      "status": "fail",
+      "note": "log_cycle() got an unexpected keyword argument 'eq_score'"
     }
   ],
   "last_cycle_at": "2026-05-25 01:01:02 UTC",
@@ -768,56 +768,6 @@
   "startup_error": null,
   "startup_phase": "RUNNING",
   "startup_log": [
-    {
-      "time": "2026-05-24 18:33:38 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 5/8: Loading telegram_bot"
-    },
-    {
-      "time": "2026-05-24 18:33:38 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 6/8: Loading bot_control + diagnostics"
-    },
-    {
-      "time": "2026-05-24 18:33:38 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 7/8: Loading StabilityMonitor"
-    },
-    {
-      "time": "2026-05-24 18:33:38 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 8/8: Loading paper_trading + mt5_connector"
-    },
-    {
-      "time": "2026-05-24 19:46:35 UTC",
-      "phase": "STARTING",
-      "detail": "Watchdog process launched"
-    },
-    {
-      "time": "2026-05-24 19:46:35 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 1/8: Loading env_repair"
-    },
-    {
-      "time": "2026-05-24 19:46:37 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 2/8: Loading runtime_state"
-    },
-    {
-      "time": "2026-05-24 19:46:37 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 3/8: Loading config"
-    },
-    {
-      "time": "2026-05-24 19:46:37 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 4/8: Loading crash_logger"
-    },
-    {
-      "time": "2026-05-24 19:46:37 UTC",
-      "phase": "CONNECTING",
-      "detail": "Step 5/8: Loading telegram_bot"
-    },
     {
       "time": "2026-05-24 19:46:37 UTC",
       "phase": "CONNECTING",
@@ -1015,6 +965,56 @@
     },
     {
       "time": "2026-05-25 00:51:01 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 8/8: Loading paper_trading + mt5_connector"
+    },
+    {
+      "time": "2026-05-26 14:07:51 UTC",
+      "phase": "STARTING",
+      "detail": "Watchdog process launched"
+    },
+    {
+      "time": "2026-05-26 14:07:51 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 1/8: Loading env_repair"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 2/8: Loading runtime_state"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 3/8: Loading config"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 4/8: Loading crash_logger"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 5/8: Loading telegram_bot"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 5.5/8: Loading telegram_commands"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 6/8: Loading bot_control + diagnostics"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
+      "phase": "CONNECTING",
+      "detail": "Step 7/8: Loading StabilityMonitor"
+    },
+    {
+      "time": "2026-05-26 14:07:54 UTC",
       "phase": "CONNECTING",
       "detail": "Step 8/8: Loading paper_trading + mt5_connector"
     }

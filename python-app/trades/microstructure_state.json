@@ -2,8 +2,8 @@
   "enabled": true,
   "hard_block": false,
   "block_reason": "",
-  "env_score": 80.0,
-  "env_grade": "EXCELLENT",
+  "env_score": 70.0,
+  "env_grade": "GOOD",
   "env_grade_color": "green",
   "safety_mode": {
     "min_env_score": 35,
@@ -15,13 +15,14 @@
     "requested": "NORMAL",
     "auto_tuned": false
   },
-  "min_confidence": 50,
+  "min_confidence": 60,
   "warnings": [
-    "\ud83e\udea4 WHIPSAW PATTERN \u2014 3 direction reversals in 5 candles"
+    "\ud83e\udea4 WHIPSAW PATTERN \u2014 3 direction reversals in 5 candles",
+    "\ud83d\udd04 Session transition in progress"
   ],
-  "warning_count": 1,
+  "warning_count": 2,
   "spread_baseline": 2.5,
-  "timestamp_utc": "2026-05-26 16:20 UTC",
+  "timestamp_utc": "2026-05-26 17:55 UTC",
   "details": {
     "open_protect": {
       "active": false,
@@ -69,29 +70,29 @@
       "aggressiveness_reduction": 0
     },
     "session_intel": {
-      "session_type": "LONDON_NY_OVERLAP",
-      "liquidity_quality": "PEAK",
-      "in_transition": false,
-      "confidence_adjust": 5,
-      "risk_multiplier": 1.1,
-      "score_bonus": 5,
-      "score_penalty": 0,
-      "description": "LONDON_NY_OVERLAP  \u2014 Liquidity: PEAK"
+      "session_type": "NEW_YORK",
+      "liquidity_quality": "HIGH",
+      "in_transition": true,
+      "confidence_adjust": -5,
+      "risk_multiplier": 0.9,
+      "score_bonus": 0,
+      "score_penalty": 5,
+      "description": "NEW_YORK [TRANSITION] \u2014 Liquidity: HIGH"
     },
     "env_score": {
-      "score": 80.0,
-      "grade": "EXCELLENT",
+      "score": 70.0,
+      "grade": "GOOD",
       "grade_color": "green",
       "penalties": {
         "spread_anomaly": 0,
         "liquidity_sweep": 0,
         "false_breakout": 25,
         "volatility_shock": 0,
-        "session_quality": 0,
+        "session_quality": 5,
         "open_protection": 0
       },
-      "total_penalty": 25,
-      "bonus": 5
+      "total_penalty": 30,
+      "bonus": 0
     }
   }
 }

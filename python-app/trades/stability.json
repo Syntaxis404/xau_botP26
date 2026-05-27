@@ -6,7 +6,7 @@
   "components": {
     "watchdog": {
       "status": "ok",
-      "last_ok_at": "2026-05-26T16:20:26Z",
+      "last_ok_at": "2026-05-26T22:30:28Z",
       "failures": 0,
       "detail": "Watchdog loop running"
     },
@@ -28,20 +28,20 @@
     "telegram": {
       "status": "ok",
       "failures": 0,
-      "last_ok_at": "2026-05-26T16:20:25Z",
+      "last_ok_at": "2026-05-26T22:25:27Z",
       "detail": "Telegram operational"
     },
     "trading_engine": {
       "status": "ok",
-      "last_cycle_at": "2026-05-26T16:20:27Z",
+      "last_cycle_at": "2026-05-26T22:30:28Z",
       "consecutive_failures": 0,
-      "detail": "Last cycle OK at 2026-05-26T16:20:27Z",
+      "detail": "Last cycle OK at 2026-05-26T22:30:28Z",
       "failures": 0
     }
   },
   "uptime_since": "2026-05-24T17:57:54Z",
   "total_reconnect_attempts": 0,
-  "cycle_count": 25,
-  "last_updated": "2026-05-26T16:20:27Z",
+  "cycle_count": 45,
+  "last_updated": "2026-05-26T22:30:28Z",
   "version": 2
 }

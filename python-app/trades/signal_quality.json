@@ -2,7 +2,7 @@
   "signal": "NO TRADE",
   "allowed": true,
   "block_reasons": [],
-  "composite_score": 100,
+  "composite_score": 94,
   "strategy": "breakout_momentum",
   "filters": {
     "m1_confirmation": {

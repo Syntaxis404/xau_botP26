@@ -1,10 +1,10 @@
 {
   "available": true,
-  "updated_at": "2026-05-26T16:20:26+00:00",
-  "cycle_count": 12,
+  "updated_at": "2026-05-26T17:55:38+00:00",
+  "cycle_count": 30,
   "price": 4521.16,
   "signal": "NO TRADE",
-  "session": "London + New York",
+  "session": "New York",
   "market": {
     "classification": "dangerous",
     "confidence": 65,
@@ -36,9 +36,9 @@
     "severity": "critical",
     "description": "Régimen peligroso",
     "spread_zscore": null,
-    "atr_zscore": null,
+    "atr_zscore": -0.98,
     "recommended_action": "avoid",
-    "window_size": 12
+    "window_size": 25
   },
   "optimization": {
     "available": false,
@@ -47,6 +47,19 @@
   },
   "rolling_stats": {
     "atr_samples": [
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
+      16.91,
       16.91,
       16.91,
       16.91,

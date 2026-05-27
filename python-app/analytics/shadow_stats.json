@@ -1,8 +1,8 @@
 {
-  "total": 13,
+  "total": 31,
   "buy_signals": 1,
   "sell_signals": 0,
-  "no_trade": 12,
+  "no_trade": 30,
   "virtual_tp": 1,
   "virtual_sl": 0,
   "virtual_open": 0,
@@ -12,5 +12,5 @@
   "exec_blocked_sl": 0,
   "missed_wins": 1,
   "missed_losses": 0,
-  "last_updated": "2026-05-26T16:20:26Z"
+  "last_updated": "2026-05-26T17:55:38Z"
 }

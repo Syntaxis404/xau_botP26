@@ -2,7 +2,7 @@
   "status": "running",
   "detail": "Watchdog active",
   "crash_count": 0,
-  "pid": 819,
-  "child_pid": 854,
-  "updated_at": "2026-05-26 16:20:22 UTC"
+  "pid": 142,
+  "child_pid": 328,
+  "updated_at": "2026-05-26 22:25:22 UTC"
 }

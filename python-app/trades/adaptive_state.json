@@ -16,14 +16,14 @@
   "sl_multiplier_base": 1.5,
   "tp_multiplier_base": 2.5,
   "min_score_required": 85,
-  "trade_score": 44,
+  "trade_score": 42,
   "score_gate_passed": false,
   "consecutive_losses": 0,
   "daily_loss_pct": 0.0,
   "daily_loss_usd": 0.0,
   "safe_mode": false,
   "spread_points": null,
-  "updated_at": "2026-05-26T16:20:26+00:00",
+  "updated_at": "2026-05-26T17:55:38+00:00",
   "atr": 16.91,
   "price": 4521.16
 }
